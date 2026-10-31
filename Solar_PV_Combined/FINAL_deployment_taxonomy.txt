@@ -1,0 +1,4 @@
+Final deployed class taxonomy (what the pipeline actually outputs):
+  - Clean
+  - Crack_Damage
+  - Surface_Debris
